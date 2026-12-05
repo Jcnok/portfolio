@@ -3,13 +3,13 @@
     "id": 1,
     "title": "Desafio Langflow",
     "description": "Projeto de código aberto: Desafio Langflow",
-    "resume": "Plataforma de atendimento inteligente que substitui menus hierárquicos por roteamento semântico avançado. Utiliza Langflow, Open-WebUI e integração via FastAPI para criar uma experiência de suporte humanizada e escalável.",
+    "resume": "Plataforma de atendimento inteligente que substitui menus hierárquicos por roteamento semântico avançado. Utiliza Langflow e OpenAI para orquestrar fluxos de trabalho, integrando-se via API a CRMs para oferecer interações fluidas e personalizadas.",
     "image": "https://raw.githubusercontent.com/Jcnok/Desafio-Langflow/main/img/diagrama.png",
     "category": "ai-automation",
     "tags": [
       "Langflow",
       "Semantic-Router",
-      "LLM",
+      "LLMs",
       "Docker"
     ],
     "codeUrl": "https://github.com/Jcnok/Desafio-Langflow",
@@ -19,14 +19,14 @@
     "id": 2,
     "title": "Crm System",
     "description": "Pipeline de dados completo para um CRM de vendas, utilizando ferramentas como Python, SQL, dbt, Gemini e Langchain.",
-    "resume": "Pipeline de dados robusto para análise de vendas com arquitetura moderna baseada em camadas (Bronze/Silver/Gold) via dbt. Implementa interface interativa com Streamlit e consultas a dados via linguagem natural utilizando Gemini AI.",
+    "resume": "Pipeline de dados robusto com modelagem em camadas (bronze, silver, gold) utilizando dbt e PostgreSQL. Implementa análise de dados com linguagem natural via LangChain e Gemini, entregando dashboards interativos em Streamlit.",
     "image": "https://raw.githubusercontent.com/Jcnok/crm-system/master/img/diagrama.gif",
     "category": "data-analysis",
     "tags": [
       "dbt",
-      "PostgreSQL",
+      "LangChain",
       "Streamlit",
-      "LangChain"
+      "PostgreSQL"
     ],
     "codeUrl": "https://github.com/Jcnok/crm-system",
     "demoUrl": "https://crm-system.streamlit.app/"
@@ -35,13 +35,13 @@
     "id": 3,
     "title": "MicrosoftInnovationChallange25  ROI Calculator",
     "description": "Projeto do hackathon da Microsoft Innovation Challange March 2025 - ROI Calculator",
-    "resume": "Ferramenta estratégica de análise de ROI comparativa impulsionada por IA para avaliação de projetos. Desenvolvida em um ambiente conteinerizado com foco em alta disponibilidade e integração com Azure OpenAI.",
+    "resume": "Ferramenta de análise financeira e comparação de projetos potencializada por IA generativa. Foca na automação de cálculos de ROI com integração robusta via Azure OpenAI, utilizando boas práticas de desenvolvimento como Docker e Poetry.",
     "image": "assets/images/projects/microsoftinnovationchallange25--roi-calculator.svg",
     "category": "ai-automation",
     "tags": [
       "Azure OpenAI",
-      "Python",
       "Streamlit",
+      "ROI-Analysis",
       "Docker"
     ],
     "codeUrl": "https://github.com/Jcnok/MicrosoftInnovationChallange25--ROI-Calculator",
@@ -51,14 +51,14 @@
     "id": 4,
     "title": "Central Atendimento Azure",
     "description": "Central de Atendimento Inteligente - Hackathon Microsoft 2025",
-    "resume": "Sistema de atendimento de alta performance baseado em arquitetura de agentes autônomos especializados. Utiliza RAG com pgvector no PostgreSQL e orquestração via FastAPI para otimizar o suporte ao cliente.",
+    "resume": "Arquitetura de atendimento inteligente baseada em agentes autônomos especializados para otimização de CX. Utiliza RAG com pgvector no PostgreSQL e Azure OpenAI para orquestrar respostas complexas e reduzir custos operacionais.",
     "image": "assets/images/projects/central-atendimento-azure.svg",
     "category": "ai-automation",
     "tags": [
       "RAG",
       "Azure OpenAI",
       "FastAPI",
-      "PostgreSQL"
+      "pgvector"
     ],
     "codeUrl": "https://github.com/Jcnok/central-atendimento-azure",
     "demoUrl": "https://github.com/Jcnok/central-atendimento-azure"
@@ -67,14 +67,14 @@
     "id": 5,
     "title": "Portfolio",
     "description": "Modelo de site para portifólio, desenvolvido com (HTML5, CSS, JavaScript)",
-    "resume": "Portfólio técnico de alto impacto focado em automação com IA, apresentando funcionalidades avançadas como chat RAG integrado. Demonstra capacidade de engenharia de software aplicada à experiência do usuário e automação.",
+    "resume": "Portfólio técnico focado em IA, demonstrando habilidades em desenvolvimento web e automação. Inclui funcionalidades avançadas como chat RAG integrado e gerador de currículos inteligente, refletindo domínio prático de LLMs.",
     "image": "assets/images/projects/portfolio.svg",
     "category": "web-development",
     "tags": [
-      "JavaScript",
+      "Gemini AI",
       "RAG",
-      "Automation",
-      "Portfolio"
+      "Web Development",
+      "Automation"
     ],
     "codeUrl": "https://github.com/Jcnok/portfolio",
     "demoUrl": "https://portfolio-jcnoks-projects.vercel.app/"
@@ -83,14 +83,14 @@
     "id": 6,
     "title": "DubAI",
     "description": "DubAI – Extensão Chrome que dubla vídeos on-line em português brasileiro com voz natural, usando legendas nativas quando disponíveis ou tradução automática via Gemini (Gemma 3 27B) pela cota gratuita da API.",
-    "resume": "Extensão para Chrome de alta complexidade que realiza tradução e dublagem em tempo real de vídeos educacionais. Utiliza modelos avançados como Gemini/Gemma e processamento de legendas para quebrar barreiras linguísticas.",
+    "resume": "Extensão Chrome inovadora que realiza dublagem em tempo real de conteúdos educacionais utilizando modelos de linguagem avançados. Implementa processamento de legendas e sincronização de voz via APIs de IA, quebrando barreiras linguísticas.",
     "image": "assets/images/projects/dubai.svg",
     "category": "ai-automation",
     "tags": [
-      "TypeScript",
       "Chrome Extension",
       "Gemini API",
-      "NLP"
+      "TypeScript",
+      "Speech-Synthesis"
     ],
     "codeUrl": "https://github.com/Jcnok/DubAI",
     "demoUrl": "https://jcnok.github.io/DubAI/"
