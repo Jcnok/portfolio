@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Desafio Langflow",
     "description": "Projeto de código aberto: Desafio Langflow",
-    "resume": "Plataforma de atendimento inteligente que substitui menus hierárquicos por roteamento semântico baseado em LLMs. O projeto demonstra proficiência em orquestração de fluxos de IA com Langflow, integração via API com CRMs e implantação escalável via Docker.",
+    "resume": "Plataforma de atendimento inteligente que substitui menus hierárquicos por roteamento semântico avançado. Integra Langflow e LLMs ao CRM da Skynet para otimizar fluxos de trabalho e proporcionar uma experiência de usuário humanizada via Docker.",
     "image": "https://raw.githubusercontent.com/Jcnok/Desafio-Langflow/main/img/diagrama.png",
     "category": "ai-automation",
     "tags": [
@@ -19,14 +19,15 @@
     "id": 2,
     "title": "Crm System",
     "description": "Pipeline de dados completo para um CRM de vendas, utilizando ferramentas como Python, SQL, dbt, Gemini e Langchain.",
-    "resume": "Pipeline de dados robusto que integra engenharia de dados moderna com análise baseada em LLMs. Demonstra domínio técnico em transformações dbt, modelagem SQL e interfaces interativas com Streamlit para consulta em linguagem natural.",
+    "resume": "Pipeline robusto de dados focado em análise de vendas, utilizando dbt para modelagem em camadas e PostgreSQL. Implementa uma interface interativa em Streamlit com capacidades de consulta em linguagem natural via LangChain e Gemini.",
     "image": "https://raw.githubusercontent.com/Jcnok/crm-system/master/img/diagrama.gif",
     "category": "data-analysis",
     "tags": [
       "dbt",
       "PostgreSQL",
+      "Streamlit",
       "LangChain",
-      "Streamlit"
+      "Data Engineering"
     ],
     "codeUrl": "https://github.com/Jcnok/crm-system",
     "demoUrl": "https://crm-system.streamlit.app/"
@@ -35,9 +36,9 @@
     "id": 3,
     "title": "MicrosoftInnovationChallange25  ROI Calculator",
     "description": "Projeto do hackathon da Microsoft Innovation Challange March 2025 - ROI Calculator",
-    "resume": "Ferramenta analítica de alto impacto para comparação de projetos com suporte de IA generativa no Azure. Reflete habilidades em desenvolvimento de aplicações Python containerizadas voltadas para otimização de decisões de negócio.",
+    "resume": "Ferramenta de análise comparativa de projetos baseada em IA, projetada para otimizar a tomada de decisão corporativa. Utiliza Azure OpenAI para processamento inteligente de dados em um ambiente conteinerizado e escalável.",
     "image": "assets/images/projects/microsoftinnovationchallange25--roi-calculator.svg",
-    "category": "machine-learning",
+    "category": "ai-automation",
     "tags": [
       "Azure OpenAI",
       "Python",
@@ -51,14 +52,15 @@
     "id": 4,
     "title": "Central Atendimento Azure",
     "description": "Central de Atendimento Inteligente - Hackathon Microsoft 2025",
-    "resume": "Sistema de atendimento avançado baseado em arquitetura de agentes autônomos e RAG para resolução complexa de problemas. Destaca competências em sistemas distribuídos, processamento vetorial com pgvector e alta performance com FastAPI.",
+    "resume": "Sistema de atendimento ao cliente escalável baseado em agentes autônomos e arquitetura RAG. Utiliza Azure OpenAI, pgvector para busca semântica e FastAPI para orquestração de alta performance em ambientes complexos.",
     "image": "assets/images/projects/central-atendimento-azure.svg",
     "category": "ai-automation",
     "tags": [
       "RAG",
       "Azure OpenAI",
+      "pgvector",
       "FastAPI",
-      "pgvector"
+      "Autonomous Agents"
     ],
     "codeUrl": "https://github.com/Jcnok/central-atendimento-azure",
     "demoUrl": "https://github.com/Jcnok/central-atendimento-azure"
@@ -67,13 +69,13 @@
     "id": 5,
     "title": "Portfolio",
     "description": "Modelo de site para portifólio, desenvolvido com (HTML5, CSS, JavaScript)",
-    "resume": "Portfólio interativo que serve como demonstração prática de capacidades em IA e automação. O projeto integra funcionalidades avançadas de RAG e geração de documentos, evidenciando um perfil técnico focado em experiência do usuário e inovação.",
+    "resume": "Portfólio técnico de alta performance com automação integrada, demonstrando expertise em IA através de um chat RAG e gerador de currículos ATS. Focado em UX moderno com stack web otimizada para showcasing de projetos.",
     "image": "assets/images/projects/portfolio.svg",
     "category": "web-development",
     "tags": [
       "JavaScript",
       "RAG",
-      "AI Automation",
+      "ATS Optimization",
       "Web Development"
     ],
     "codeUrl": "https://github.com/Jcnok/portfolio",
@@ -83,14 +85,14 @@
     "id": 6,
     "title": "DubAI",
     "description": "DubAI – Extensão Chrome que dubla vídeos on-line em português brasileiro com voz natural, usando legendas nativas quando disponíveis ou tradução automática via Gemini (Gemma 3 27B) pela cota gratuita da API.",
-    "resume": "Extensão de navegador inovadora que realiza dublagem em tempo real utilizando modelos de linguagem de ponta e processamento de áudio. Demonstra habilidades avançadas em TypeScript, manipulação de DOM e integração eficiente de APIs de IA.",
+    "resume": "Extensão Chrome inovadora que automatiza a tradução e dublagem em tempo real de conteúdos educacionais. Utiliza o modelo Gemma 3/Gemini para processamento de linguagem natural e sincronização de voz, quebrando barreiras linguísticas.",
     "image": "assets/images/projects/dubai.svg",
     "category": "ai-automation",
     "tags": [
-      "TypeScript",
       "Chrome Extension",
       "Gemini API",
-      "Speech Synthesis"
+      "TypeScript",
+      "NLP"
     ],
     "codeUrl": "https://github.com/Jcnok/DubAI",
     "demoUrl": "https://jcnok.github.io/DubAI/"
